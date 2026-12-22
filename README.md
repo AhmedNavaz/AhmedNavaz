@@ -34,8 +34,8 @@ Calm, lightweight app for sleep, mindfulness and daily routines. **10,000+ downl
 
 `Flutter` `Dart` `Mobile` `UX`
 
-### [Throughline](https://github.com/AhmedNavaz/throughline): Open-Source AI Coding Workspace
-Desktop app that keeps one coding conversation per project across Claude Code and Codex. Import your existing chats, switch agents mid-task and hand off context to teammates, all on your own subscriptions.
+### [Codeshi](https://github.com/AhmedNavaz/codeshi): Open-Source AI Coding Workspace
+Free desktop app for macOS and Windows that keeps one coding conversation per project across Claude Code, Codex, Gemini and local Ollama models. Switch agents mid-task without losing context, run tasks in parallel and continue working from your iPhone.
 
 `Electron` `Node.js` `JavaScript` `Claude Code` `Codex` `Open source`
 
